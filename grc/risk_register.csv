@@ -1,0 +1,7 @@
+risk_id,title,likelihood,impact,owner
+R-001,Key Vault misconfiguration exposes secrets,4,5,SecOps
+R-002,Overly permissive SAP role leads to SoD conflict,3,4,Finance IT
+R-003,Unpatched ServiceNow app vulnerability,3,3,IT Ops
+R-004,Shadow SaaS - unsanctioned data sharing,2,4,Data Gov
+R-005,Weak MFA enrollment coverage in AAD,4,4,Identity
+R-006,Inadequate IR runbook for ransomware,2,5,IR Team

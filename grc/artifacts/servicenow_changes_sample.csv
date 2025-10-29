@@ -1,0 +1,4 @@
+number,opened_at,short_description,category,cmdb_ci,assignment_group,approval,sys_created_by,state
+CHG003001,2025-09-14 12:10:00,Deploy hotfix KB-4412,Software,prod-app-01,Change Management,approved,svc.change,Implemented
+CHG003002,2025-09-20 09:42:00,DB parameter tuning,Database,prod-db-01,DBA,approved,svc.change,Implemented
+CHG003003,2025-10-02 16:03:00,Rotate Key Vault secrets,Security,azure-keyvault-01,Security,approved,svc.change,Implemented

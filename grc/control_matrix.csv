@@ -1,0 +1,5 @@
+control_id,domain,description,evidence_path,status
+C-001,Change Management,All PROD changes require approvals and CAB review,grc/artifacts/servicenow_changes_sample.csv,In Place
+C-002,Access Management,Quarterly SAP role review with SoD check,grc/iam/access_review.md,Planned
+C-003,Data Protection,DLP policies applied to High classification,grc/dataprotection/README.md,In Place
+C-004,Incident Response,IR playbook with RACI and comms templates,grc/ir/README.md,In Place
